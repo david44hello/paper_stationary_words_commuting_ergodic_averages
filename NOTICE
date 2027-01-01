@@ -1,0 +1,15 @@
+Third-party Lean source
+
+Johnny Paglino, Birkhoff's pointwise ergodic theorem for ergodic maps.
+Copyright (c) 2026 Johnny Paglino. All rights reserved.
+
+Path in this repository
+lean/StationaryWords/External/Paglino/Birkhoff.lean
+
+Original source, unchanged
+https://github.com/paglijoh-code/kolakoski-results/blob/c20fd6e11759f67e7e39d1ea10691e65a7a06792/lean/Foundations/Foundations/Dynamics/Ergodic/Birkhoff.lean
+
+SHA-256 960f4e2ed3f759ce1066de57b7b089652ba890eb2d8b96fa2f9a599158ef8a42
+
+The Apache License, Version 2.0 accompanying that source is included in
+lean/StationaryWords/External/Paglino/LICENSE.

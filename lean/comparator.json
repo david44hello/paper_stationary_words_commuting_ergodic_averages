@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "StationaryWords.Walks.generic_entropy",
+    "StationaryWords.Shift.atomic",
+    "StationaryWords.Shift.all_points_and_paths",
+    "StationaryWords.Shift.time_limits",
+    "StationaryWords.Shift.support_ergodic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

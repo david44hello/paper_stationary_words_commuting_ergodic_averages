@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: All-points return-times failure, critical return walks and universal cancellation
+  description: Five results from version 1. A strictly ergodic weakly mixing sign shift with zero entropy has a dense null G-delta set of words with extreme self-correlations. Each such word realizes all joinings and measurable joining paths against almost every point of any compact metric homeomorphism with an ergodic invariant probability. On the specified towers every odd sign observation can be approximated arbitrarily closely in measure by one giving this joining property. More generally, for a stationary weakly mixing sign law with minimal uniquely ergodic support and a matching point, the whole matching set is dense, null and G-delta, and the square is transitive. Independent fair-sign scenery on a walk with bounded stationary increments yields a sharp full-sequence correlation bound for generic sign words and attainment on progressions. A separate strictly ergodic shift with pure point coordinate spectrum has a point cancelling each integrable test almost everywhere for each probability-preserving automorphism.
+  authors: [Dave Goel]
+  license: CC-BY-NC-SA-4.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.DS]
+  msc2020: [37A30, 37A35, 37A05, 60G60]
+sources:
+- title: All-Points Return Times Can Fail Under Strict Ergodicity and Weak Mixing
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25839155
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25839155
+  relationship: formalizes
+  note: Version 1 of December 31, 2026, DOI 10.5281/zenodo.25839156.
+prover:
+  name: Lean
+  version: v4.37.1
+dependencies:
+- name: mathlib
+  version: v4.37.1
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: All-points return-times failure, critical return walks and universal cancellation
+  abstract: Five results from version 1. A strictly ergodic weakly mixing sign shift with zero entropy has a dense null G-delta set of words with extreme self-correlations. Each such word realizes all joinings and measurable joining paths against almost every point of any compact metric homeomorphism with an ergodic invariant probability. On the specified towers every odd sign observation can be approximated arbitrarily closely in measure by one giving this joining property. More generally, for a stationary weakly mixing sign law with minimal uniquely ergodic support and a matching point, the whole matching set is dense, null and G-delta, and the square is transitive. Independent fair-sign scenery on a walk with bounded stationary increments yields a sharp full-sequence correlation bound for generic sign words and attainment on progressions. A separate strictly ergodic shift with pure point coordinate spectrum has a point cancelling each integrable test almost everywhere for each probability-preserving automorphism.
+status:
+  scope: Theorem 4.3 including Lemma 4.1 and Theorem 4.2, the title and path example, Theorem 5.4 for the full matching set, Theorem 5.6 including the general construction of Theorems 5.3 and 5.5, and Theorem 5.7. Only the three standard Lean axioms are used.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Gemini, ChatGPT]
+    tool_setup: "Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: Theorem 4.3 concerns the sign scenery of a walk with bounded stationary increments. The title example and Theorem 5.7 use separate sign shifts. The compact sign systems are represented by the supports of laws on two-sided Boolean sequences. Boolean values encode ±1. Time averages use positive prefixes. Theorem 5.6 takes a specified tower model, an odd observation and a positive tolerance. Theorem 5.4 starts with a stationary weakly mixing sign law with minimal uniquely ergodic support and a nonempty matching set. The title example supplies all these premises of Theorem 5.4. The existence results need no additional assumptions. This selection covers the sign examples, their joining theorems and the critical walk. It excludes the separate moving-start, coupling and return criteria, the simultaneous vector attainment of Theorem 4.4, the supporting tracking lemma 5.1 and the general products conclusion of Theorem 5.2, which uses an external jump estimate.
+review:
+  status: machine-checked
+  reviewers: []
+alignment:
+  namespace: StationaryWords
+  statements:
+  - source: Theorem 4.3 including Lemma 4.1 and Theorem 4.2, full-sequence correlation bound for generic words of entropy in [0, log 2] and attainment of both signed extremes on every progression of positive modulus for the critical walk.
+    lean: StationaryWords.Walks.generic_entropy
+    module: RegistryChallenge
+    status: proved
+  - source: Theorem 5.7, for every 0 < ε < 1, cancellation for integrable tests of probability-preserving automorphisms at one point in a strictly ergodic shift with atomic coordinate spectrum of mass greater than 1 − ε at −1.
+    lean: StationaryWords.Shift.atomic
+    module: RegistryChallenge
+    status: proved
+  - source: Abstract and Section 5, one example realizing all joining paths and the all-points return-times counterexample on the same dense null G-delta set, using compact metric partner spaces with a homeomorphism and an ergodic invariant Borel probability.
+    lean: StationaryWords.Shift.all_points_and_paths
+    module: RegistryChallenge
+    status: proved
+  - source: Theorem 5.6 including 5.3 and 5.5, approximation of every odd sign observation on the specified tower within each positive tolerance, giving a common matching word and dense null set for joinings and time-stamped paths.
+    lean: StationaryWords.Shift.time_limits
+    module: RegistryChallenge
+    status: proved
+  - source: Theorem 5.4, full matching set and transitivity of the square for each stationary weakly mixing sign law with minimal uniquely ergodic support and a nonempty matching set.
+    lean: StationaryWords.Shift.support_ergodic
+    module: RegistryChallenge
+    status: proved
