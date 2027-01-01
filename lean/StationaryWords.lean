@@ -1,0 +1,30 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+public import StationaryWords.Gram
+public import StationaryWords.CoordinateLines
+public import StationaryWords.Moving
+public import StationaryWords.MovingMean
+public import StationaryWords.MovingEven
+public import StationaryWords.StationaryMoves
+public import StationaryWords.LocalReturns
+public import StationaryWords.Critical
+public import StationaryWords.CriticalWeight
+public import StationaryWords.JumpCorners
+public import StationaryWords.JumpDistance
+public import StationaryWords.PeriodVisits
+public import StationaryWords.Tracking
+public import StationaryWords.OddProducts
+public import StationaryWords.SupportMatch
+public import StationaryWords.Joinings
+public import StationaryWords.EveryJoining
+public import StationaryWords.TimeLimits
+public import StationaryWords.Atomic
+public import StationaryWords.AllPoints
+public import StationaryWords.GridRealize
+public import StationaryWords.GridFibers
+public import StationaryWords.GridPivots
+public import StationaryWords.FaceCriterion
+public import StationaryWords.ModulatedPairs
+public import StationaryWords.CubeExclusion
+public import StationaryWords.ClockParts
+public import StationaryWords.PositiveReturns
